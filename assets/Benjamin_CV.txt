@@ -1,0 +1,44 @@
+Benjamin Delanyo Kataboh
+Web Developer & UI/UX Designer
+
+Contact Information:
+Email: Benjamincarta3@gmail.com
+Phone: +233 597 703 531
+Location: Ghana
+
+Professional Summary:
+Dedicated web developer and UI/UX designer with over a year of experience crafting digital experiences that captivate and convert. Passionate about blending creativity with technology to build websites that are visually stunning and highly functional.
+
+Skills:
+- Front-End Development: HTML, CSS, JavaScript, React
+- Design Tools: Figma, Adobe XD, Adobe Photoshop, Adobe Illustrator, Adobe Premiere
+- Responsive Design & UX
+- Website Maintenance & Refactoring
+- CMS & E-commerce Development
+- Design-to-Code Conversion
+- Security & Hardening
+
+Experience:
+Web Developer & UI/UX Designer
+Personal Projects | 2023 - Present
+- Developed responsive websites using modern web technologies
+- Created user-centered designs with intuitive interfaces
+- Optimized websites for performance and accessibility
+
+Education:
+Bachelor of Science in Computer Science
+University Name | Year of Graduation
+
+Projects:
+- Personal Portfolio Website: Built with HTML, CSS, JavaScript
+- Various UI/UX designs for mobile and web applications
+
+Certifications:
+- [Add relevant certifications]
+
+Languages:
+- English (Fluent)
+- [Other languages if applicable]
+
+References:
+Available upon request.

@@ -1,0 +1,24 @@
+{
+  "name": "personal-website",
+  "version": "1.0.0",
+  "description": "Personal website with contact form backend",
+  "main": "Pages/server.js",
+  "scripts": {
+    "start": "node Pages/server.js",
+    "dev": "nodemon Pages/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "imagemin": "^8.0.1",
+    "imagemin-jpegtran": "^7.0.0",
+    "imagemin-pngquant": "^9.0.2",
+    "clean-css": "^5.3.2",
+    "uglify-js": "^3.17.4"
+  }
+}
